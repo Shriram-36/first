@@ -15,5 +15,8 @@ Our vision is to create a transparent, on-chain recognition system where contrib
 - Integrate with DAO governance systems for automated badge assignments.
 - Provide a public leaderboard of badge holders.
 
-## 5. Contract Address
-*To be deployed on Stacks blockchain - Address will be available after deployment.*
+## 5. Contract 
+<img width="1896" height="894" alt="image" src="https://github.com/user-attachments/assets/ebafb3d8-c8ec-442f-9f02-43ed3a972518" />
+
+## 6. Contract Adress
+ST1NB9K7DFWPG69TR7BZ417SDDBS407CGTXK2NRWS.project-Community-Badges
